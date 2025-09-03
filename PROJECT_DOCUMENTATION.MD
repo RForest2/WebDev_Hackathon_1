@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-[Provide a brief summary of the project, including the theme and objectives.]
+A fun, interactive guide to Toronto’s must-see spots, exciting activities, and delicious eats, helping visitors explore the city like a local.
 
 ## Team Members:
 
@@ -18,7 +18,7 @@
 
 ### Samridhi:
 
--   Was responsible for [specific tasks], focusing on [specific HTML elements].
+-   Worked on the Food & Cafe section, wrote fun descriptions, and make the layout look nice and inviting.
 
 ### Tuan Luyen:
 
