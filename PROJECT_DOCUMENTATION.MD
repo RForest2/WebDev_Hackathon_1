@@ -18,7 +18,7 @@
 
 ### Samridhi:
 
--   Was responsible for [specific tasks], focusing on [specific HTML elements].
+-   Worked on the Food & Cafe section, wrote fun descriptions, and make the layout look nice and inviting.
 
 ### Tuan Luyen:
 
