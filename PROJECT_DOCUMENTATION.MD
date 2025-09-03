@@ -3,6 +3,7 @@
 ## Project Overview
 
 [Provide a brief summary of the project, including the theme and objectives.]
+We are building a travel guide for Toronto, including Places to Visit, current seasonal events and restaurants/cafes
 
 ## Team Members:
 
@@ -14,7 +15,7 @@
 
 ### Reese Forest:
 
--   Worked on [specific elements] of the webpage.
+-   Worked on the "Places to Visit" part of the webpage.
 
 ### Samridhi:
 
